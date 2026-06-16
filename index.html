@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EMBER & OAK — Modern wood-fired fine dining in New York City. Reserve your table for an unforgettable culinary experience." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>EMBER & OAK — Fire. Flavor. Experience.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Page Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-name">EMBER & OAK</span>
+        <span class="loader-tagline">Fire. Flavor. Experience.</span>
+      </div>
+      <div class="loader-bar"><div class="loader-progress" id="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <a href="#hero">
+        <span class="nav-logo-main">EMBER & OAK</span>
+        <span class="nav-logo-sub">New York City</span>
+      </a>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#story" class="nav-link">Our Story</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#chef" class="nav-link">Chef</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#events" class="nav-link">Events</a></li>
+      <li><a href="#location" class="nav-link">Visit</a></li>
+    </ul>
+    <a href="#reservations" class="btn-reserve nav-reserve">Reserve A Table</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <ul class="mobile-nav-links">
+        <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+        <li><a href="#menu" class="mobile-nav-link">Menu</a></li>
+        <li><a href="#chef" class="mobile-nav-link">Chef</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#events" class="mobile-nav-link">Events</a></li>
+        <li><a href="#location" class="mobile-nav-link">Visit</a></li>
+      </ul>
+      <a href="#reservations" class="btn-reserve mobile-reserve">Reserve A Table</a>
+    </div>
+  </div>
+
+  <!-- SECTION 1: Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=85&auto=format&fit=crop"
+        alt="EMBER & OAK Restaurant Interior"
+        class="hero-bg-img"
+        loading="eager"
+      />
+      <div class="hero-overlay"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-fire-accent"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal-text">New York City · Fine Dining</div>
+      <h1 class="hero-headline">
+        <span class="reveal-line">An Evening</span>
+        <span class="reveal-line italic">Worth</span>
+        <span class="reveal-line">Remembering</span>
+      </h1>
+      <p class="hero-sub reveal-fade">Wood-fired cooking. Good ingredients. A room where time slows down.</p>
+      <div class="hero-cta reveal-fade">
+        <a href="#reservations" class="btn-primary">Reserve A Table</a>
+        <a href="#menu" class="btn-ghost">Explore Menu</a>
+      </div>
+    </div>
+    <div class="hero-bottom-bar">
+      <div class="hero-stat"><span class="stat-number">2019</span><span class="stat-label">Est.</span></div>
+      <div class="hero-stat"><span class="stat-number">2×</span><span class="stat-label">Michelin Stars</span></div>
+      <div class="hero-stat"><span class="stat-number">#4</span><span class="stat-label">NYC Fine Dining</span></div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Story -->
+  <section class="story" id="story">
+    <div class="story-header">
+      <span class="section-label reveal-fade">Our Philosophy</span>
+      <h2 class="section-title reveal-split">The Art of<br /><em>Fire &amp; Flavor</em></h2>
+    </div>
+
+    <div class="story-block story-block--left">
+      <div class="story-image-wrap parallax-img">
+        <img
+          src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&q=85&auto=format&fit=crop"
+          alt="Wood fire cooking"
+          class="story-img"
+          loading="lazy"
+        />
+      </div>
+      <div class="story-text reveal-fade">
+        <span class="story-num">01</span>
+        <h3 class="story-subtitle">The Flame That Defines Us</h3>
+        <p>We built this restaurant around a single hearth. Not as a concept, not as décor — as the actual center of everything we cook. The oak fires burn at temperatures a gas line simply can't reach, and that difference shows up in every bite.</p>
+        <p>The wood comes from upstate New York. We pick it ourselves — white oak mostly, some applewood in cooler months. The moisture content has to be right, the density has to be right. It probably sounds obsessive. It is, a little.</p>
+      </div>
+    </div>
+
+    <div class="story-block story-block--right">
+      <div class="story-text reveal-fade">
+        <span class="story-num">02</span>
+        <h3 class="story-subtitle">Ingredients Beyond Compare</h3>
+        <p>We work with 23 farms, and we've been working with most of them for years. The relationships matter more than any contract could. Our beef comes from grass-fed heritage cattle we visit ourselves. The fish arrives live from Maine — same boats, every morning.</p>
+        <p>The menu changes because the ingredients do. That's the honest reason, not a philosophy statement. When the first ramps show up in April, we build around them. When they're gone, we move on.</p>
+      </div>
+      <div class="story-image-wrap parallax-img">
+        <img
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=85&auto=format&fit=crop"
+          alt="Premium ingredients"
+          class="story-img"
+          loading="lazy"
+        />
+      </div>
+    </div>
+
+    <div class="story-block story-block--left">
+      <div class="story-image-wrap parallax-img">
+        <img
+          src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=900&q=85&auto=format&fit=crop"
+          alt="Dining experience"
+          class="story-img"
+          loading="lazy"
+        />
+      </div>
+      <div class="story-text reveal-fade">
+        <span class="story-num">03</span>
+        <h3 class="story-subtitle">An Experience, Not Just a Meal</h3>
+        <p>A lot goes into a night here — the light, the pace of service, the temperature of the room. We think about things most guests never consciously notice. That's exactly the point. You should leave feeling something without quite knowing why.</p>
+        <p>Each service has a shape to it. Not theatrical, just deliberate. Every plate is thought through. We don't wing it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Menu / Signature Dishes -->
+  <section class="menu" id="menu">
+    <div class="menu-header">
+      <span class="section-label reveal-fade">Signature Dishes</span>
+      <h2 class="section-title reveal-split">Crafted with<br /><em>Intention</em></h2>
+      <p class="menu-intro reveal-fade">We don't have a large menu — we have a focused one. Everything on it is something we'd be happy to eat ourselves.</p>
+    </div>
+    <div class="menu-grid">
+
+      <div class="dish-card reveal-up" data-delay="0">
+        <div class="dish-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700&q=85&auto=format&fit=crop"
+            alt="Wood Fired Ribeye"
+            loading="lazy"
+          />
+          <div class="dish-overlay">
+            <span class="dish-hover-label">View Dish</span>
+          </div>
+        </div>
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3 class="dish-name">Wood Fired Ribeye</h3>
+            <span class="dish-price">$82</span>
+          </div>
+          <p class="dish-desc">45-day dry-aged prime ribeye over white oak at 1,200°F. Bone marrow butter, truffle jus, charcoal salt. This is the dish people come back for.</p>
+          <span class="dish-tag">Chef's Signature</span>
+        </div>
+      </div>
+
+      <div class="dish-card reveal-up" data-delay="100">
+        <div class="dish-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=700&q=85&auto=format&fit=crop"
+            alt="Truffle Pasta"
+            loading="lazy"
+          />
+          <div class="dish-overlay">
+            <span class="dish-hover-label">View Dish</span>
+          </div>
+        </div>
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3 class="dish-name">Black Truffle Pasta</h3>
+            <span class="dish-price">$54</span>
+          </div>
+          <p class="dish-desc">Hand-rolled pappardelle, Périgord black truffle, aged Parmigiano-Reggiano, smoked butter. Truffle shaved tableside. Simple, expensive, worth every cent.</p>
+          <span class="dish-tag">Fan Favourite</span>
+        </div>
+      </div>
+
+      <div class="dish-card reveal-up" data-delay="200">
+        <div class="dish-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=700&q=85&auto=format&fit=crop"
+            alt="Smoked Salmon Tartare"
+            loading="lazy"
+          />
+          <div class="dish-overlay">
+            <span class="dish-hover-label">View Dish</span>
+          </div>
+        </div>
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3 class="dish-name">Smoked Salmon Tartare</h3>
+            <span class="dish-price">$38</span>
+          </div>
+          <p class="dish-desc">Cold-smoked Atlantic salmon, Osetra caviar, crème fraîche, cucumber gel, brioche crisps. A starter we've never managed to take off the menu.</p>
+          <span class="dish-tag">Seasonal</span>
+        </div>
+      </div>
+
+      <div class="dish-card reveal-up" data-delay="0">
+        <div class="dish-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=700&q=85&auto=format&fit=crop"
+            alt="Charred Octopus"
+            loading="lazy"
+          />
+          <div class="dish-overlay">
+            <span class="dish-hover-label">View Dish</span>
+          </div>
+        </div>
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3 class="dish-name">Charred Octopus</h3>
+            <span class="dish-price">$46</span>
+          </div>
+          <p class="dish-desc">Slow-braised Mediterranean octopus, charred to order. Romesco, smoked paprika oil, pickled fennel, cured lemon. People who say they don't like octopus order this twice.</p>
+          <span class="dish-tag">House Special</span>
+        </div>
+      </div>
+
+      <div class="dish-card reveal-up" data-delay="100">
+        <div class="dish-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=700&q=85&auto=format&fit=crop"
+            alt="Wild Mushroom Risotto"
+            loading="lazy"
+          />
+          <div class="dish-overlay">
+            <span class="dish-hover-label">View Dish</span>
+          </div>
+        </div>
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3 class="dish-name">Wild Mushroom Risotto</h3>
+            <span class="dish-price">$42</span>
+          </div>
+          <p class="dish-desc">Carnaroli risotto with foraged chanterelle, morel, and porcini. White wine reduction, smoked Gruyère, crispy sage. Our vegetarian guests don't feel like an afterthought.</p>
+          <span class="dish-tag">Vegetarian</span>
+        </div>
+      </div>
+
+      <div class="dish-card reveal-up" data-delay="200">
+        <div class="dish-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?w=700&q=85&auto=format&fit=crop"
+            alt="Chocolate Lava Soufflé"
+            loading="lazy"
+          />
+          <div class="dish-overlay">
+            <span class="dish-hover-label">View Dish</span>
+          </div>
+        </div>
+        <div class="dish-info">
+          <div class="dish-top">
+            <h3 class="dish-name">Chocolate Lava Soufflé</h3>
+            <span class="dish-price">$28</span>
+          </div>
+          <p class="dish-desc">Valrhona 72% dark chocolate, molten centre, oak-smoked vanilla ice cream. Order it when you order your mains — it takes 18 minutes and it's worth every one of them.</p>
+          <span class="dish-tag">Dessert</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="menu-cta reveal-fade">
+      <a href="#reservations" class="btn-primary">Reserve Your Table</a>
+      <span class="menu-note">Tasting menus available upon request. Seasonal ingredients may vary.</span>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Chef -->
+  <section class="chef" id="chef">
+    <div class="chef-inner">
+      <div class="chef-image-side">
+        <div class="chef-img-wrap parallax-img">
+          <img
+            src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=900&q=85&auto=format&fit=crop"
+            alt="Executive Chef Marcus Cole"
+            loading="lazy"
+          />
+        </div>
+        <div class="chef-awards">
+          <div class="award-item reveal-fade">
+            <span class="award-icon">★★</span>
+            <span class="award-text">Michelin Stars 2023–2025</span>
+          </div>
+          <div class="award-item reveal-fade">
+            <span class="award-icon">◆</span>
+            <span class="award-text">James Beard Award Finalist</span>
+          </div>
+          <div class="award-item reveal-fade">
+            <span class="award-icon">▲</span>
+            <span class="award-text">Food & Wine Best New Chef</span>
+          </div>
+        </div>
+      </div>
+      <div class="chef-content reveal-fade">
+        <span class="section-label">The Visionary</span>
+        <h2 class="chef-title">Chef<br /><em>Marcus Cole</em></h2>
+        <div class="chef-divider"></div>
+        <p class="chef-bio">Marcus grew up in Charleston watching his grandfather cook whole hog over red oak coals. He's talked about that memory in every interview he's given. The smoke, the patience, the smell of wood and fat and time — it's where his cooking comes from, and you can taste it.</p>
+        <p class="chef-bio">He trained under three-Michelin-starred chefs in Paris and Tokyo, then spent a year in the Basque Country studying wood-fire techniques he couldn't find in any textbook. When he came back, he knew exactly what he wanted to build.</p>
+        <p class="chef-bio">EMBER & OAK is that. The food is technically precise — Marcus doesn't cut corners — but it doesn't feel like a demonstration. It feels like something cooked for you, by someone who actually cares whether you enjoyed it.</p>
+        <div class="chef-quote">
+          <blockquote>"Fire doesn't lie. It demands that you be present, patient, and humble. Everything I cook is an attempt to honour that."</blockquote>
+          <cite>— Chef Marcus Cole</cite>
+        </div>
+        <a href="#reservations" class="btn-primary">Dine with the Chef</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Gallery — Infinite Marquee -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header">
+      <span class="section-label reveal-fade">The Experience</span>
+      <h2 class="section-title reveal-split">Moments That<br /><em>Stay With You</em></h2>
+    </div>
+    <div class="gallery-marquee-wrap">
+      <div class="gallery-marquee-track" id="gallery-track">
+        <!-- Original set — duplicated by JS for seamless loop -->
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=85&auto=format&fit=crop" alt="Dining room" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=85&auto=format&fit=crop" alt="Restaurant interior" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=85&auto=format&fit=crop" alt="Wood fired ribeye" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=85&auto=format&fit=crop" alt="Food spread" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=600&q=85&auto=format&fit=crop" alt="Pasta dish" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=600&q=85&auto=format&fit=crop" alt="Restaurant bar" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=85&auto=format&fit=crop" alt="Dinner table" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=85&auto=format&fit=crop" alt="Plated dish" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=600&q=85&auto=format&fit=crop" alt="Open kitchen" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+        <div class="gm-item">
+          <img src="https://images.unsplash.com/photo-1541614101331-1a5a3a194e92?w=600&q=85&auto=format&fit=crop" alt="Chef at work" loading="lazy" />
+          <div class="gm-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: Private Events -->
+  <section class="events" id="events">
+    <div class="events-header">
+      <span class="section-label reveal-fade">Private Dining</span>
+      <h2 class="section-title reveal-split">Celebrate in<br /><em>Extraordinary Style</em></h2>
+    </div>
+    <div class="events-grid">
+
+      <div class="event-card reveal-up" data-delay="0">
+        <div class="event-img-wrap">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700&q=85&auto=format&fit=crop" alt="Corporate Events" loading="lazy" />
+        </div>
+        <div class="event-content">
+          <span class="event-icon">◆</span>
+          <h3 class="event-title">Corporate Events</h3>
+          <p>Whether it's a client dinner or an end-of-year celebration, our private rooms handle 10 to 60 guests. We manage the menu, the timing, the details. You focus on the conversation.</p>
+          <a href="#reservations" class="event-link">Enquire Now →</a>
+        </div>
+      </div>
+
+      <div class="event-card reveal-up" data-delay="150">
+        <div class="event-img-wrap">
+          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=700&q=85&auto=format&fit=crop" alt="Birthdays" loading="lazy" />
+        </div>
+        <div class="event-content">
+          <span class="event-icon">◆</span>
+          <h3 class="event-title">Birthday Celebrations</h3>
+          <p>We've done 40th birthdays, 70th birthdays, 16ths that somehow ended up elegant. Tell us who the night is for and what matters to them — we'll handle the rest.</p>
+          <a href="#reservations" class="event-link">Enquire Now →</a>
+        </div>
+      </div>
+
+      <div class="event-card reveal-up" data-delay="300">
+        <div class="event-img-wrap">
+          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700&q=85&auto=format&fit=crop" alt="Private Dining" loading="lazy" />
+        </div>
+        <div class="event-content">
+          <span class="event-icon">◆</span>
+          <h3 class="event-title">Private Dining Room</h3>
+          <p>Eighteen seats. One table. Complete privacy. We build the menu around your evening and assign a dedicated sommelier to the room. Book it when the occasion actually calls for it.</p>
+          <a href="#reservations" class="event-link">Enquire Now →</a>
+        </div>
+      </div>
+
+      <div class="event-card reveal-up" data-delay="450">
+        <div class="event-img-wrap">
+          <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=700&q=85&auto=format&fit=crop" alt="Special Celebrations" loading="lazy" />
+        </div>
+        <div class="event-content">
+          <span class="event-icon">◆</span>
+          <h3 class="event-title">Engagements &amp; Anniversaries</h3>
+          <p>We've helped with more proposals than we can count. Some guests tell us in advance and we coordinate every detail. Some don't, and we figure it out as the evening unfolds. Either way, we're rooting for you.</p>
+          <a href="#reservations" class="event-link">Enquire Now →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 7: Reservations -->
+  <section class="reservations" id="reservations">
+    <div class="reservations-bg">
+      <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1920&q=80&auto=format&fit=crop" alt="Restaurant" loading="lazy" />
+      <div class="reservations-overlay"></div>
+    </div>
+    <div class="reservations-inner">
+      <div class="reservations-content reveal-fade">
+        <span class="section-label">Reserve Your Table</span>
+        <h2 class="reservations-title">An Unforgettable<br /><em>Evening Awaits</em></h2>
+        <p class="reservations-sub">Tables are available Tuesday through Sunday. For parties of 8 or more, please contact us directly.</p>
+        <div class="reservation-note">
+          <span>📞</span>
+          <span>+1 (212) 555-0192</span>
+        </div>
+      </div>
+      <form class="reservation-form reveal-fade" id="reservation-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-name">Full Name</label>
+            <input type="text" id="res-name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="res-phone">Phone</label>
+            <input type="tel" id="res-phone" name="phone" placeholder="+1 (212) 000-0000" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-email">Email</label>
+            <input type="email" id="res-email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="res-guests">Guests</label>
+            <select id="res-guests" name="guests" required>
+              <option value="" disabled selected>Select guests</option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="7">7 Guests</option>
+              <option value="8+">8+ Guests (Contact Us)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-date">Date</label>
+            <input type="date" id="res-date" name="date" required />
+          </div>
+          <div class="form-group">
+            <label for="res-time">Time</label>
+            <select id="res-time" name="time" required>
+              <option value="" disabled selected>Select time</option>
+              <option value="17:30">5:30 PM</option>
+              <option value="18:00">6:00 PM</option>
+              <option value="18:30">6:30 PM</option>
+              <option value="19:00">7:00 PM</option>
+              <option value="19:30">7:30 PM</option>
+              <option value="20:00">8:00 PM</option>
+              <option value="20:30">8:30 PM</option>
+              <option value="21:00">9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group form-group--full">
+          <label for="res-notes">Special Requests</label>
+          <textarea id="res-notes" name="notes" placeholder="Dietary requirements, special occasions, or any other notes..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Confirm Reservation</button>
+        <p class="form-disclaimer">We will confirm your reservation within 2 hours. Cancellations must be made 24 hours in advance.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- SECTION 8: Guest Reviews -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-header">
+      <span class="section-label reveal-fade">Guest Reviews</span>
+      <h2 class="section-title reveal-split">What Our Guests<br /><em>Are Saying</em></h2>
+    </div>
+    <div class="testimonials-track-wrap">
+      <div class="testimonials-track" id="testimonials-track">
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"I've dined at three-Michelin-starred restaurants across Europe and Asia. EMBER & OAK belongs in that conversation without hesitation. The wood-fired ribeye is the single best piece of beef I have ever tasted. This is the restaurant New York deserved all along."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="James R." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">James R.</span>
+              <span class="testimonial-via">via OpenTable · Verified Diner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"We celebrated our anniversary here and it was nothing short of magical. The service is impeccable — attentive without being intrusive. The tasting menu took us on an 11-course journey we are still talking about months later. Truly a once-in-a-lifetime evening."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Sophia M." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Sophia &amp; Daniel M.</span>
+              <span class="testimonial-via">via Resy · Anniversary Dinner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"As a food critic for 15 years, I have developed a healthy scepticism of hype. EMBER & OAK is the rare restaurant that transcends it. Chef Cole's truffle pasta alone justifies the reservation. The charred octopus starter is genius — simple, bold, unforgettable."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Michael T." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Michael T.</span>
+              <span class="testimonial-via">The New York Times · Food Critic</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"The atmosphere is unlike any restaurant I've been to in New York. The open fire kitchen creates this incredible warmth and theatre. You feel like you're witnessing something ancient and yet completely new. The wild mushroom risotto was transcendent."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Priya K." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Priya K.</span>
+              <span class="testimonial-via">via Yelp · Elite Reviewer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"I flew in from London specifically to eat here after reading about it in Eater. The charred octopus and the chocolate soufflé were worth every mile. The sommelier's wine pairing was flawless — each glass felt like it was chosen just for us. Already planning my return."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Oliver B." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Oliver B.</span>
+              <span class="testimonial-via">via Google · London, UK</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"We booked the private dining room for a corporate dinner and every single guest was blown away. Chef Cole came out to introduce each course personally. The ribeye was cooked to an impossible precision. We have already booked our next event here."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="David L." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">David L.</span>
+              <span class="testimonial-via">via OpenTable · Corporate Dinner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"My husband proposed to me here and I could not have asked for a more perfect setting. The staff arranged a single white rose on the table and a special dessert with a message. The kindness and care they showed us was beyond anything I expected. This place has our hearts forever."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Natalie V." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Natalie V.</span>
+              <span class="testimonial-via">via Resy · Engagement Dinner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"I'm a chef myself and I don't say this lightly — the technique on display at EMBER & OAK is exceptional. The smoke penetration on the ribeye is something I have never achieved in my own kitchen. I left with a notebook full of ideas and a very full, very happy stomach."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Carlos M." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Carlos M.</span>
+              <span class="testimonial-via">via Google · Executive Chef, Miami</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"Three visits in six months and somehow it gets better every time. The seasonal menu changes keep it fresh and exciting. Last visit, the smoked salmon tartare with Osetra caviar was the most beautiful thing I've eaten this year. Chef Marcus Cole is in a league of his own."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Aisha N." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Aisha N.</span>
+              <span class="testimonial-via">via OpenTable · Regular Guest</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"Brought my parents here for their 40th wedding anniversary — two people who are notoriously difficult to impress at restaurants. They have not stopped talking about it since. My father said the ribeye reminded him of a meal he had in Argentina forty years ago. Highest praise imaginable."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Thomas W." loading="lazy" />
+            </div>
+            <div>
+              <span class="testimonial-name">Thomas W.</span>
+              <span class="testimonial-via">via Google · Anniversary Celebration</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="testimonials-nav">
+        <button class="testimonials-btn" id="testimonials-prev" aria-label="Previous">←</button>
+        <div class="testimonials-dots" id="testimonials-dots"></div>
+        <button class="testimonials-btn" id="testimonials-next" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: Location -->
+  <section class="location" id="location">
+    <div class="location-inner">
+      <div class="location-info reveal-fade">
+        <span class="section-label">Find Us</span>
+        <h2 class="location-title">In the Heart of<br /><em>New York City</em></h2>
+        <div class="location-detail">
+          <span class="loc-icon">▲</span>
+          <div>
+            <strong>Address</strong>
+            <p>142 West 58th Street<br />New York, NY 10019</p>
+          </div>
+        </div>
+        <div class="location-detail">
+          <span class="loc-icon">◷</span>
+          <div>
+            <strong>Opening Hours</strong>
+            <p>Tuesday – Thursday: 5:30 PM – 10:30 PM</p>
+            <p>Friday – Saturday: 5:30 PM – 11:30 PM</p>
+            <p>Sunday: 5:00 PM – 10:00 PM</p>
+            <p>Monday: Closed</p>
+          </div>
+        </div>
+        <div class="location-detail">
+          <span class="loc-icon">☎</span>
+          <div>
+            <strong>Contact</strong>
+            <p>+1 (212) 555-0192</p>
+            <p>hello@emberoaknyc.com</p>
+          </div>
+        </div>
+        <div class="location-detail">
+          <span class="loc-icon">P</span>
+          <div>
+            <strong>Parking</strong>
+            <p>Valet parking available from 5:00 PM daily. Garage parking at Columbus Circle (0.2mi). Nearest subway: N/Q/R/W at 57th St.</p>
+          </div>
+        </div>
+        <a href="#reservations" class="btn-primary">Reserve A Table</a>
+      </div>
+      <div class="location-map reveal-img">
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1739693945767!2d-73.98203!3d40.765278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258f87d4cd317%3A0x3abf46b5ce7fae22!2sW%2058th%20St%20%26%20Columbus%20Ave%2C%20New%20York%2C%20NY%2010019!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="EMBER & OAK Location"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h2 class="footer-logo">EMBER & OAK</h2>
+        <p class="footer-tagline">Fire. Flavor. Experience.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.x.com" class="social-link" aria-label="X" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.732-8.85L2.25 2.25h6.914l4.262 5.634 5.818-6.634zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#chef">Chef</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#events">Private Events</a></li>
+          <li><a href="#location">Visit Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Press &amp; Awards</h4>
+        <ul>
+          <li><a href="#">★★ Michelin Stars 2025</a></li>
+          <li><a href="#">James Beard Finalist</a></li>
+          <li><a href="#">Food &amp; Wine Best New Chef</a></li>
+          <li><a href="#">Eater NY — Restaurant of the Year</a></li>
+          <li><a href="#">The NY Times — ★★★★</a></li>
+          <li><a href="#">Bon Appétit Hot 10</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Stay Informed</h4>
+        <p>New menus, upcoming events, the occasional note from the kitchen. Nothing you didn't ask for.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <div class="footer-awards">
+          <span>★★ Michelin 2025</span>
+          <span>James Beard Finalist</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 EMBER & OAK. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Form Success Modal -->
+  <div class="modal" id="success-modal">
+    <div class="modal-inner">
+      <div class="modal-icon">✓</div>
+      <h3>Reservation Requested</h3>
+      <p>Thank you. We will confirm your table within 2 hours. Check your email for confirmation details.</p>
+      <button class="btn-primary" id="modal-close">Close</button>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="modal-backdrop"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
